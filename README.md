@@ -36,4 +36,4 @@
 
 ### Contact:
 
-<a href="https://t.me/whofoss"><img src="https://img.shields.io/badge/Telegram-191724?style=for-the-badge&logo=telegram&logoColor=white"/></a><a href="https://github.com/WhoFoss"><img src="https://img.shields.io/badge/GitHub-191724?style=for-the-badge&logo=github&logoColor=white"/></a>
+<a href="https://smp18.simplex.im/a#3qYOch-fj4QTXtaxZ1snrhYPnJjMDN2EHOvTB1QJLvA"><img src="https://img.shields.io/badge/SimpleX-191724?style=for-the-badge&logo=simplex&logoColor=white"/></a><a href="https://github.com/WhoFoss"><img src="https://img.shields.io/badge/GitHub-191724?style=for-the-badge&logo=github&logoColor=white"/></a>
