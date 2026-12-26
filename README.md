@@ -30,10 +30,14 @@
 
 ### OS:
 
-<a href="https://ubuntu.com/"><img src="https://img.shields.io/badge/Ubuntu-191724?style=for-the-badge&logo=ubuntu&logoColor=white"/></a><a href="https://tails.boum.org/"><img src="https://img.shields.io/badge/Tails-191724?style=for-the-badge&logo=torproject&logoColor=white"/></a><a href="https://www.android.com/"><img src="https://img.shields.io/badge/Android-191724?style=for-the-badge&logo=android&logoColor=white"/></a>
+<a href="https://ubuntu.com/"><img src="https://img.shields.io/badge/Ubuntu-111111?style=for-the-badge&logo=ubuntu&logoColor=9e9e9e"/></a><a href="https://tails.boum.org/"><img src="https://img.shields.io/badge/Tails-111111?style=for-the-badge&logo=torproject&logoColor=9e9e9e"/></a><a href="https://www.android.com/"><img src="https://img.shields.io/badge/Android-111111?style=for-the-badge&logo=android&logoColor=9e9e9e"/></a>
 
 ---
 
-### Contact:
+<h3 align="center">Find me online</h3>
 
-<a href="https://smp18.simplex.im/a#3qYOch-fj4QTXtaxZ1snrhYPnJjMDN2EHOvTB1QJLvA"><img src="https://img.shields.io/badge/SimpleX-191724?style=for-the-badge&logo=simplex&logoColor=white"/></a><a href="https://github.com/WhoFoss"><img src="https://img.shields.io/badge/GitHub-191724?style=for-the-badge&logo=github&logoColor=white"/></a>
+<p align="center">
+<a href="https://t.me/whofoss"><img src="https://img.shields.io/badge/Telegram-111111?style=for-the-badge&logo=telegram&logoColor=9e9e9e" alt="Telegram"/></a>
+<a href="https://github.com/WhoFoss"><img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=9e9e9e" alt="GitHub"/></a>
+<a href="https://sourceforge.net/projects/whofoss/"><img src="https://img.shields.io/badge/SourceForge-111111?style=for-the-badge&logo=sourceforge&logoColor=9e9e9e" alt="SourceForge"/></a>
+</p>
