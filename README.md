@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/img/terminal.svg" alt="whofoss@github:~$ whoami - WhoFoss" width="100%"/>
+  <img src="assets/img/terminal-dark.svg" alt="whofoss@github:~$ whoami - WhoFoss" width="100%"/>
 </p>
 
 <p align="center">
