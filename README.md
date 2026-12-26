@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/WhoFoss"><img src="assets/terminal.svg" alt="whofoss@github:~$ whoami - WhoFoss"/></a>
+  <a href="https://github.com/WhoFoss"><img src="assets/img/terminal.svg" alt="whofoss@github:~$ whoami - WhoFoss"/></a>
 </p>
 <p align="center">
   <strong>Android ROM Developer · LineageOS · MicroG · Linux · Open Source</strong>
