@@ -3,10 +3,18 @@
 </p>
 
 <p align="center">
-  I'm a developer learning Python and Brainfuck.<br/>
-  In my free time, I maintain LineageOS with integrated MicroG for the Redmi Note 13 4G.<br/>
- <b>Here you'll find my scripts and dotfiles.</b>
+  <a href="https://github.com/WhoFoss"><img src="assets/terminal.svg" alt="whofoss@github:~$ whoami - WhoFoss"/></a>
 </p>
+<p align="center">
+  <strong>Android ROM Developer · LineageOS · MicroG · Linux · Open Source</strong>
+</p>
+<p align="center">
+  Maintaining LineageOS with integrated MicroG for the Redmi Note 13 4G.
+</p>
+
+<img src="assets/divider.svg" alt="" width="100%"/>
+
+I'm a developer learning Python and Brainfuck. In my free time, I maintain LineageOS with integrated MicroG for the Redmi Note 13 4G. <b>Here you'll find my scripts and dotfiles.</b>
 
 > For educational purposes only!
 
