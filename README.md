@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/img/05e092c96904c9795d89909b0e0cc967.jpg" alt="Banner"/>
+  <img src="assets/img/terminal.svg" alt="whofoss@github:~$ whoami - WhoFoss" width="100%"/>
 </p>
 
 <p align="center">
