@@ -10,7 +10,7 @@
 
 > For educational purposes only!
 
----
+<img src="assets/img/divider.svg" alt="" width="50%"/>
 
 <details>
 <summary> My Skills</summary>
