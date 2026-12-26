@@ -39,5 +39,5 @@
 <p align="center">
 <a href="https://t.me/whofoss"><img src="https://img.shields.io/badge/Telegram-111111?style=for-the-badge&logo=telegram&logoColor=9e9e9e" alt="Telegram"/></a>
 <a href="https://github.com/WhoFoss"><img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=9e9e9e" alt="GitHub"/></a>
-<a href="https://sourceforge.net/projects/whofoss/"><img src="https://img.shields.io/badge/SourceForge-111111?style=for-the-badge&logo=sourceforge&logoColor=9e9e9e" alt="SourceForge"/></a>
+<a href="https://sourceforge.net/u/whofoss/profile/"><img src="https://img.shields.io/badge/SourceForge-111111?style=for-the-badge&logo=sourceforge&logoColor=9e9e9e" alt="SourceForge"/></a>
 </p>
