@@ -18,6 +18,8 @@
 <a href="#"><img src="https://img.shields.io/badge/Bash-191724?style=for-the-badge&logo=gnubash&logoColor=white"/></a><a href="#"><img src="https://img.shields.io/badge/Python-191724?style=for-the-badge&logo=python&logoColor=white"/></a><a href="#"><img src="https://img.shields.io/badge/C-191724?style=for-the-badge&logo=c&logoColor=white"/></a><a href="#"><img src="https://img.shields.io/badge/Rust-191724?style=for-the-badge&logo=rust&logoColor=white"/></a><a href="#"><img src="https://img.shields.io/badge/Linux-191724?style=for-the-badge&logo=linux&logoColor=white"/></a><a href="#"><img src="https://img.shields.io/badge/Android-191724?style=for-the-badge&logo=android&logoColor=white"/></a><a href="#"><img src="https://img.shields.io/badge/HTML-191724?style=for-the-badge&logo=html5&logoColor=white"/></a><a href="#"><img src="https://img.shields.io/badge/CSS-191724?style=for-the-badge&logo=css3&logoColor=white"/></a><a href="#"><img src="https://img.shields.io/badge/Brainfuck-191724?style=for-the-badge&logo=coffeescript&logoColor=white"/></a>
 </details>
 
+---
+
 <details>
 <summary> Device & ROM</summary>
 <br/>
