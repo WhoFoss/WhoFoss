@@ -12,6 +12,10 @@
   Maintaining LineageOS with integrated MicroG for the Redmi Note 13 4G.
 </p>
 
+<img src="assets/img/divider.svg" alt="" width="100%" />
+
+<img src="assets/label-up-experience.svg" alt="" height="28" />
+
 <img src="assets/divider.svg" alt="" width="100%"/>
 
 I'm a developer learning Python and Brainfuck. In my free time, I maintain LineageOS with integrated MicroG for the Redmi Note 13 4G. <b>Here you'll find my scripts and dotfiles.</b>
