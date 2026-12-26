@@ -15,7 +15,7 @@
 <details>
 <summary> My Skills</summary>
 <br/>
-<a href="#"><img src="https://img.shields.io/badge/Bash-191724?style=for-the-badge&logo=gnubash&logoColor=white"/></a><a href="#"><img src="https://img.shields.io/badge/Python-191724?style=for-the-badge&logo=python&logoColor=white"/></a><a href="#"><img src="https://img.shields.io/badge/C-191724?style=for-the-badge&logo=c&logoColor=white"/></a><a href="#"><img src="https://img.shields.io/badge/Rust-191724?style=for-the-badge&logo=rust&logoColor=white"/></a><a href="#"><img src="https://img.shields.io/badge/Linux-191724?style=for-the-badge&logo=linux&logoColor=white"/></a><a href="#"><img src="https://img.shields.io/badge/Android-191724?style=for-the-badge&logo=android&logoColor=white"/></a><a href="#"><img src="https://img.shields.io/badge/HTML-191724?style=for-the-badge&logo=html5&logoColor=white"/></a><a href="#"><img src="https://img.shields.io/badge/CSS-191724?style=for-the-badge&logo=css3&logoColor=white"/></a><a href="#"><img src="https://img.shields.io/badge/Brainfuck-191724?style=for-the-badge&logo=coffeescript&logoColor=white"/></a>
+<a href="#"><img src="https://img.shields.io/badge/Bash-111111?style=for-the-badge&logo=gnubash&logoColor=9e9e9e"/></a><a href="#"><img src="https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=9e9e9e"/></a><a href="#"><img src="https://img.shields.io/badge/C-111111?style=for-the-badge&logo=c&logoColor=9e9e9e"/></a><a href="#"><img src="https://img.shields.io/badge/Rust-111111?style=for-the-badge&logo=rust&logoColor=9e9e9e"/></a><a href="#"><img src="https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=9e9e9e"/></a><a href="#"><img src="https://img.shields.io/badge/Android-111111?style=for-the-badge&logo=android&logoColor=9e9e9e"/></a><a href="#"><img src="https://img.shields.io/badge/HTML-111111?style=for-the-badge&logo=html5&logoColor=9e9e9e"/></a><a href="#"><img src="https://img.shields.io/badge/CSS-111111?style=for-the-badge&logo=css3&logoColor=9e9e9e"/></a><a href="#"><img src="https://img.shields.io/badge/Brainfuck-111111?style=for-the-badge&logo=coffeescript&logoColor=9e9e9e"/></a>
 </details>
 
 ---
@@ -23,14 +23,14 @@
 <details>
 <summary> Device & ROM</summary>
 <br/>
-<a href="https://sourceforge.net/projects/whofoss/files/sapphire/los23/lineage-23.2-20260610-UNOFFICIAL-sapphire.zip/download"><img src="https://img.shields.io/badge/LineageOS-191724?style=for-the-badge&logo=lineageos&logoColor=white"/></a><a href="https://github.com/WhoFoss/Build-LineageOS-MicroG"><img src="https://img.shields.io/badge/MicroG-191724?style=for-the-badge&logo=android&logoColor=white"/></a><a href="https://kernelsu.org/"><img src="https://img.shields.io/badge/KernelSU-191724?style=for-the-badge&logo=linux&logoColor=white"/></a><a href="https://github.com/WhoFoss"><img src="https://img.shields.io/badge/Redmi_Note_13_4G-191724?style=for-the-badge&logo=xiaomi&logoColor=white"/></a>
+<a href="https://sourceforge.net/projects/whofoss/files/sapphire/los23/lineage-23.2-20260610-UNOFFICIAL-sapphire.zip/download"><img src="https://img.shields.io/badge/LineageOS-111111?style=for-the-badge&logo=lineageos&logoColor=9e9e9e"/></a><a href="https://github.com/WhoFoss/Build-LineageOS-MicroG"><img src="https://img.shields.io/badge/MicroG-111111?style=for-the-badge&logo=android&logoColor=9e9e9e"/></a><a href="https://kernelsu.org/"><img src="https://img.shields.io/badge/KernelSU-111111?style=for-the-badge&logo=linux&logoColor=9e9e9e"/></a><a href="https://github.com/WhoFoss"><img src="https://img.shields.io/badge/Redmi_Note_13_4G-111111?style=for-the-badge&logo=xiaomi&logoColor=9e9e9e"/></a>
 </details>
 
 ---
 
 ### OS:
 
-<a href="https://ubuntu.com/"><img src="https://img.shields.io/badge/Ubuntu-111111?style=for-the-badge&logo=ubuntu&logoColor=9e9e9e"/></a><a href="https://tails.boum.org/"><img src="https://img.shields.io/badge/Tails-111111?style=for-the-badge&logo=torproject&logoColor=9e9e9e"/></a><a href="https://www.android.com/"><img src="https://img.shields.io/badge/Android-111111?style=for-the-badge&logo=android&logoColor=9e9e9e"/></a>
+<a href="https://www.debian.org/"><img src="https://img.shields.io/badge/Debian-111111?style=for-the-badge&logo=debian&logoColor=9e9e9e"/></a><a href="https://tails.boum.org/"><img src="https://img.shields.io/badge/Tails-111111?style=for-the-badge&logo=torproject&logoColor=9e9e9e"/></a><a href="https://www.android.com/"><img src="https://img.shields.io/badge/Android-111111?style=for-the-badge&logo=android&logoColor=9e9e9e"/></a>
 
 ---
 
