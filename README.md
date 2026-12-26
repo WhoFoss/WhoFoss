@@ -12,7 +12,7 @@
   Maintaining LineageOS with integrated MicroG for the Redmi Note 13 4G.
 </p>
 
-<img src="assets/img/divider.svg" alt="" width="100%" />
+<img src="assets/img/divider (1).svg" alt="" width="100%" />
 
 <img src="assets/label-up-experience.svg" alt="" height="28" />
 
